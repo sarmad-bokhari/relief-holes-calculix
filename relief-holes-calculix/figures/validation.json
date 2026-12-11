@@ -1,0 +1,56 @@
+{
+  "kt_vs_heywood": [
+    {
+      "d_over_W": 0.1,
+      "kt_ccx": 3.055,
+      "kt_heywood": 3.032,
+      "diff_pct": 0.76
+    },
+    {
+      "d_over_W": 0.2,
+      "kt_ccx": 3.162,
+      "kt_heywood": 3.14,
+      "diff_pct": 0.71
+    },
+    {
+      "d_over_W": 0.3,
+      "kt_ccx": 3.38,
+      "kt_heywood": 3.347,
+      "diff_pct": 0.97
+    },
+    {
+      "d_over_W": 0.4,
+      "kt_ccx": 3.751,
+      "kt_heywood": 3.693,
+      "diff_pct": 1.55
+    },
+    {
+      "d_over_W": 0.5,
+      "kt_ccx": 4.349,
+      "kt_heywood": 4.25,
+      "diff_pct": 2.33
+    }
+  ],
+  "mesh_study_dW_0_2": [
+    {
+      "elements_per_diameter": 10,
+      "elements": 1522,
+      "kt": 3.1092
+    },
+    {
+      "elements_per_diameter": 20,
+      "elements": 3401,
+      "kt": 3.1531
+    },
+    {
+      "elements_per_diameter": 40,
+      "elements": 8049,
+      "kt": 3.1624
+    },
+    {
+      "elements_per_diameter": 80,
+      "elements": 21196,
+      "kt": 3.1646
+    }
+  ]
+}
