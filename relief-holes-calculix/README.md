@@ -78,4 +78,4 @@ relief_study.py    relief-hole sweep and figures
 
 ## About
 
-Mechanical engineer working in FEA (CalculiX, Python), CFD and numerical simulation. I take on stress analysis projects. Contact: *add your Fiverr link here*.
+Mechanical engineer working in FEA (CalculiX, Python), CFD and numerical simulation. I take on stress analysis projects. Contact: [Fiver Link](https://www.fiverr.com/sarmadbokhari)
